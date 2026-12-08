@@ -1,4 +1,4 @@
-# 🏥 LiveBed — Real-Time Healthcare Access Platform
+# 🏥 LiveBed - Real-Time Healthcare Access Platform
 
 **🔗 Live:** [livebed.vercel.app](https://livebed.vercel.app/)
 
